@@ -19,7 +19,7 @@
     "@reduxjs/toolkit": "1.6.2",
     "@sentry/browser": "6.13.3",
     "faker": "5.5.3",
-    "axios": "0.24.0",
+    "axios": "0.36.0",
     "date-fns": "2.25.0",
     "lodash": "4.17.21",
     "mdi-react": "8.1.0",
